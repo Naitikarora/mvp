@@ -1,0 +1,6 @@
+{
+  "name": "CASH TRACE - Predictive Cybercrime & ATM Risk Analytics",
+  "description": "Predictive analytics and geospatial intelligence platform for cybercrime complaint clustering, ATM cash-out risk scoring, and predictive law enforcement patrol dispatching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
